@@ -1,12 +1,16 @@
-![Deepframe Logo](./assets/deepframe-logo.png)
+ <p align="center">
+  <img src="./assets/deepframe-logo.png" width="100" height="100" alt="Deepframe Logo" />
+</p>
 
 # Deepframe
 
 **Building software with purpose.**
 
-![Deepframe Banner](./assets/deepframe-banner.png)
+<p align="center">
+  <img src="./assets/deepframe-banner.png" width="600" alt="Deepframe Banner" />
+</p>
 
-Deepframe is an independent software development organization focused on building software, tools, and technologies with an emphasis on quality, simplicity, and thoughtful engineering.
+Deepframe is an independent software development organization focused on creating software, tools, and technologies with an emphasis on quality, simplicity, and thoughtful engineering.
 
 We believe good software doesn't need to be complicated. It needs to work well, solve real problems, and be built to last.
 
