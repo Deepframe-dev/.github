@@ -1,41 +1,45 @@
+![Deepframe Logo](./assets/deepframe-logo.png)
+
 # Deepframe
 
 **Building software with purpose.**
 
-Deepframe is an independent software development organization focused on creating software, tools, and technologies with an emphasis on quality, simplicity, and thoughtful engineering.
+![Deepframe Banner](./assets/deepframe-banner.png)
+
+Deepframe is an independent software development organization focused on building software, tools, and technologies with an emphasis on quality, simplicity, and thoughtful engineering.
 
 We believe good software doesn't need to be complicated. It needs to work well, solve real problems, and be built to last.
 
 ---
 
-### What we do
+## What We Do
 
-We work across different areas of software development, exploring ideas and turning them into practical projects.
+We work across different areas of software development, turning ideas into practical projects.
 
-- **Systems** — Operating systems, low-level software, and system utilities.
-- **Applications** — Desktop and mobile applications designed around usability.
-- **Development** — Tools, frameworks, and software infrastructure.
-- **Research** — Exploring new technologies and engineering approaches.
+| Area | Focus |
+|---|---|
+| Systems | Operating systems, low-level software, and system utilities |
+| Applications | Desktop and mobile applications |
+| Development | Developer tools and software infrastructure |
+| Research | Exploring new technologies and engineering approaches |
 
-### Projects
+## Projects
 
-Our projects are developed independently, with each one serving a specific purpose.
+We develop and maintain independent projects across multiple areas of technology.
 
-Explore our repositories to see what we're working on.
+Explore our repositories to discover what we're building.
 
-[GitHub Repositories](https://github.com/Deepframe-dev)
+**[Explore our repositories →](https://github.com/Deepframe-dev)**
 
-### Principles
+## Our Principles
 
 - **Simplicity** — Keep things understandable.
-- **Quality** — Prioritize thoughtful implementation over rushed releases.
+- **Quality** — Prioritize thoughtful engineering.
 - **Privacy** — Respect users and their data.
 - **Transparency** — Be clear about what our software does.
 - **Independence** — Build and maintain our own direction.
 
----
-
-### Contact
+## Get in Touch
 
 For questions, collaboration, or general inquiries:
 
@@ -43,4 +47,6 @@ For questions, collaboration, or general inquiries:
 
 ---
 
-<sub>Deepframe — Independent software development.</sub>
+<p align="center">
+  <sub>Deepframe · Independent software development.</sub>
+</p>
